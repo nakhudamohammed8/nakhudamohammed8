@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm an aspiring technology apprentice
 
-<!--
-**nakhudamohammed8/nakhudamohammed8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm currently studying IT and Business and exploring software development, data analysis and DevOps.
 
-Here are some ideas to get you started:
+## What I'm learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- C#, HTML, CSS and JavaScript through coursework
+- Python, automated testing and basic continuous integration
+- How digital services are monitored and maintained
+- Excel and data analytics
+
+## Projects
+
+- **DevOps starter portfolio** — AI-assisted learning projects covering HTTP health checks, application log analysis and automated tests. I'm working through the examples to practise running, testing and modifying software.
+
+I'm interested in developing practical skills through an apprenticeship and learning how reliable software is built and maintained.
