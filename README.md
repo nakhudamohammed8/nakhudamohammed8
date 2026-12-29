@@ -1,16 +1,12 @@
 # Hi, I'm an aspiring technology apprentice
 
-I'm currently studying IT and Business and exploring software development, data analysis and DevOps.
+I'm currently studying BTEC IT and A-level Business. I'm interested in software development, data analytics and DevOps.
 
-## What I'm learning
+## Skills and interests
 
-- C#, HTML, CSS and JavaScript through coursework
-- Python, automated testing and basic continuous integration
-- How digital services are monitored and maintained
+- C#, HTML, CSS and JavaScript (coursework)
+- Databases and spreadsheet analysis
 - Excel and data analytics
+- Interested in learning more about automation, software testing and reliable digital services
 
-## Projects
-
-- **DevOps starter portfolio** — AI-assisted learning projects covering HTTP health checks, application log analysis and automated tests. I'm working through the examples to practise running, testing and modifying software.
-
-I'm interested in developing practical skills through an apprenticeship and learning how reliable software is built and maintained.
+I am looking to develop my technical and problem-solving skills through an apprenticeship.
