@@ -1,16 +1,16 @@
 # Hi, I'm an aspiring technology apprentice
 
-I'm currently studying IT and Business and exploring software development, data analysis and DevOps.
+I'm currently studying IT and Business, with an interest in software development, data analysis and DevOps.
 
-## What I'm learning
+## Skills and interests
 
 - C#, HTML, CSS and JavaScript through coursework
-- Python, automated testing and basic continuous integration
-- How digital services are monitored and maintained
 - Excel and data analytics
+- Exploring Python, automated testing and continuous integration
+- Learning how digital services are monitored and maintained
 
-## Projects
+## Learning project
 
-- **DevOps starter portfolio** — guided learning projects covering HTTP health checks, application log analysis and automated tests. I'm reviewing the examples to practise running, testing and modifying software. The repository is currently private while I work through it.
+- [DevOps basics](https://github.com/nakhudamohammed8/devops-basics) — beginner guided exercises for counting log messages, checking a local web service and running basic automated tests.
 
-I'm interested in developing practical skills through an apprenticeship and learning how reliable software is built and maintained.
+I'm interested in developing practical technology skills through an apprenticeship.
